@@ -1,0 +1,1516 @@
+{
+  "chain": [
+    {
+      "index": 1,
+      "timestamp": "2026-02-17T22:04:31.263668",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218033431",
+      "details": {
+        "transaction_count": 1000,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "7b2cca51c466aaeebcf78f4c35ee8750a5acbb8c5561ede9995ed7e240df336e"
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-02-17T22:04:31.270218",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218033431",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 5,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "7b2cca51c466aaeebcf78f4c35ee8750a5acbb8c5561ede9995ed7e240df336e",
+      "hash": "c5016b734b09efb11a06db2aa2aba59e6101eca3780dbe4c7c2ab20eaae8f45b"
+    },
+    {
+      "index": 3,
+      "timestamp": "2026-02-17T22:20:06.130477",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218035006",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "c5016b734b09efb11a06db2aa2aba59e6101eca3780dbe4c7c2ab20eaae8f45b",
+      "hash": "a6bcaed48d8fe937fae39b5eb01a73dc49fe6f221b9c115d1077ba4e8361e605"
+    },
+    {
+      "index": 4,
+      "timestamp": "2026-02-17T22:20:06.139507",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218035006",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "a6bcaed48d8fe937fae39b5eb01a73dc49fe6f221b9c115d1077ba4e8361e605",
+      "hash": "3120944012f5251a6e3da1576ff8305640805171be5fd19670e3879a0b3a39c4"
+    },
+    {
+      "index": 5,
+      "timestamp": "2026-02-17T22:26:35.639769",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218035635",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "3120944012f5251a6e3da1576ff8305640805171be5fd19670e3879a0b3a39c4",
+      "hash": "f5f32df4842da363f25eb6f669b052f102b679046282cb7bba81d6b052ac0806"
+    },
+    {
+      "index": 6,
+      "timestamp": "2026-02-17T22:26:35.646132",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218035635",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "f5f32df4842da363f25eb6f669b052f102b679046282cb7bba81d6b052ac0806",
+      "hash": "ad40f04f1dfa1f270eb8b8e98f82f93d685495ccd23e409d32e3b6183816e1fe"
+    },
+    {
+      "index": 7,
+      "timestamp": "2026-02-17T22:32:25.748107",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218040225",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "ad40f04f1dfa1f270eb8b8e98f82f93d685495ccd23e409d32e3b6183816e1fe",
+      "hash": "623369ec9546592c46c39b5db34a8b7a315b30e8fb43bd89ca16d74644950cfb"
+    },
+    {
+      "index": 8,
+      "timestamp": "2026-02-17T22:32:25.755430",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218040225",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "623369ec9546592c46c39b5db34a8b7a315b30e8fb43bd89ca16d74644950cfb",
+      "hash": "b2f2ab11f0b2c9e326cd11ea908c785c82ec6c0b2861a42286156eaf7a98d4c7"
+    },
+    {
+      "index": 9,
+      "timestamp": "2026-02-17T22:34:18.912370",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218040418",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "b2f2ab11f0b2c9e326cd11ea908c785c82ec6c0b2861a42286156eaf7a98d4c7",
+      "hash": "c53b55aa10495998ad32dfc77bacdc47a344bdb93d9d3dbb50dfcfeb37520842"
+    },
+    {
+      "index": 10,
+      "timestamp": "2026-02-17T22:34:18.917636",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218040418",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "c53b55aa10495998ad32dfc77bacdc47a344bdb93d9d3dbb50dfcfeb37520842",
+      "hash": "07eb93cb2c191fbca103a27e8b381d6915484d2714b0ffb6ccd67369f3408df7"
+    },
+    {
+      "index": 11,
+      "timestamp": "2026-02-17T22:36:05.530686",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218040605",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "07eb93cb2c191fbca103a27e8b381d6915484d2714b0ffb6ccd67369f3408df7",
+      "hash": "a39fe2f3e08d6245f2b4f2b24d8e9aebe33dc3fe42135807448f57071ad265f1"
+    },
+    {
+      "index": 12,
+      "timestamp": "2026-02-17T22:36:05.537149",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218040605",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "a39fe2f3e08d6245f2b4f2b24d8e9aebe33dc3fe42135807448f57071ad265f1",
+      "hash": "e6282af59dcf3f5e4afd68cd567ca4e4dd051dd7511a82a08a15ac7ea9f53b9a"
+    },
+    {
+      "index": 13,
+      "timestamp": "2026-02-17T22:36:43.629302",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218040643",
+      "details": {
+        "transaction_count": 1000,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "e6282af59dcf3f5e4afd68cd567ca4e4dd051dd7511a82a08a15ac7ea9f53b9a",
+      "hash": "6f1368ad6475989e681f4ca645ce7c6e812e9dfbbe2b0504b8670978ccef37a2"
+    },
+    {
+      "index": 14,
+      "timestamp": "2026-02-17T22:36:43.634133",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218040643",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 5,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "6f1368ad6475989e681f4ca645ce7c6e812e9dfbbe2b0504b8670978ccef37a2",
+      "hash": "70b33e670ab1a18903ade4b447b68a1b3a0b4b7e927ed577298b7bc421e6b9fc"
+    },
+    {
+      "index": 15,
+      "timestamp": "2026-02-17T22:46:26.107955",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218041626",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "70b33e670ab1a18903ade4b447b68a1b3a0b4b7e927ed577298b7bc421e6b9fc",
+      "hash": "91d7d869bd6edc6d41d63e53e766a50fd380244e8fdf30ad7d1706225482acd6"
+    },
+    {
+      "index": 16,
+      "timestamp": "2026-02-17T22:46:26.114487",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218041626",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "91d7d869bd6edc6d41d63e53e766a50fd380244e8fdf30ad7d1706225482acd6",
+      "hash": "aa16e1bfc4df037119c7611c1ab632eb0e8d0c199f267b667976430d7f187635"
+    },
+    {
+      "index": 17,
+      "timestamp": "2026-02-17T22:52:33.257520",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218042233",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "aa16e1bfc4df037119c7611c1ab632eb0e8d0c199f267b667976430d7f187635",
+      "hash": "2d5e659a29461e0d03cae1c98eeaa2bbed19b25a141ed56cd1bf6600f7b22d45"
+    },
+    {
+      "index": 18,
+      "timestamp": "2026-02-17T22:52:33.265385",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218042233",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "2d5e659a29461e0d03cae1c98eeaa2bbed19b25a141ed56cd1bf6600f7b22d45",
+      "hash": "b56fdf906b8b1add04ba8355c5d65b8a233f90c2b142a3fde809921cafe18836"
+    },
+    {
+      "index": 19,
+      "timestamp": "2026-02-17T22:56:38.659398",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218042638",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "b56fdf906b8b1add04ba8355c5d65b8a233f90c2b142a3fde809921cafe18836",
+      "hash": "352d8a3556b785873127cacaf0de5f0d53a0de6fa56fe6a10ca07e5789c870d6"
+    },
+    {
+      "index": 20,
+      "timestamp": "2026-02-17T22:56:38.667527",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218042638",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "352d8a3556b785873127cacaf0de5f0d53a0de6fa56fe6a10ca07e5789c870d6",
+      "hash": "1bf7b0a7c37d8f17ee4f341f0e37824218d1a56c2da5f5bcd5eec483db97ed8f"
+    },
+    {
+      "index": 21,
+      "timestamp": "2026-02-18T03:03:24.294411",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218083324",
+      "details": {
+        "transaction_count": 1000,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "1bf7b0a7c37d8f17ee4f341f0e37824218d1a56c2da5f5bcd5eec483db97ed8f",
+      "hash": "358661b773553871a8efff477b7e46d3e9f8ef6fae2b7f0c63ed6d08529ff0bf"
+    },
+    {
+      "index": 22,
+      "timestamp": "2026-02-18T03:03:24.307427",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218083324",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 5,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "358661b773553871a8efff477b7e46d3e9f8ef6fae2b7f0c63ed6d08529ff0bf",
+      "hash": "2f898fc3b215cc0531ccc4f1b3d137dc7ecde2ed64da2746a7e099732408b932"
+    },
+    {
+      "index": 23,
+      "timestamp": "2026-02-18T03:09:37.457249",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218083937",
+      "details": {
+        "transaction_count": 1000,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "2f898fc3b215cc0531ccc4f1b3d137dc7ecde2ed64da2746a7e099732408b932",
+      "hash": "c76c7ccfeb2de7ee48887c462a6c4d7c9b9c90574c26e69b72e770a4306a24af"
+    },
+    {
+      "index": 24,
+      "timestamp": "2026-02-18T03:09:37.469274",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218083937",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 5,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "c76c7ccfeb2de7ee48887c462a6c4d7c9b9c90574c26e69b72e770a4306a24af",
+      "hash": "a9eedf511e6a681bb705f4424fa83211b7fb29e4f919b3bdff2fa3b47fb1d6ea"
+    },
+    {
+      "index": 25,
+      "timestamp": "2026-02-18T03:18:42.498152",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218084842",
+      "details": {
+        "transaction_count": 1000,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "a9eedf511e6a681bb705f4424fa83211b7fb29e4f919b3bdff2fa3b47fb1d6ea",
+      "hash": "2d2a7472b31da7c18d45df0d7f151f9f98ef24390fb367cb3e8fc06e8c3b0cda"
+    },
+    {
+      "index": 26,
+      "timestamp": "2026-02-18T03:18:42.508552",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218084842",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 5,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "2d2a7472b31da7c18d45df0d7f151f9f98ef24390fb367cb3e8fc06e8c3b0cda",
+      "hash": "9b1d87336df086651802ec7b4b86a4128a28587f99308ea9cf3dbd1bf2f467b6"
+    },
+    {
+      "index": 27,
+      "timestamp": "2026-02-18T08:57:02.059960",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218142702",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "9b1d87336df086651802ec7b4b86a4128a28587f99308ea9cf3dbd1bf2f467b6",
+      "hash": "61ab6d747b32fc6f1ebedbeb2d0fad665ff9f129a2b21e3fc3daa666f87deffa"
+    },
+    {
+      "index": 28,
+      "timestamp": "2026-02-18T08:57:02.072882",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218142702",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "61ab6d747b32fc6f1ebedbeb2d0fad665ff9f129a2b21e3fc3daa666f87deffa",
+      "hash": "03cb31fcb49e884f505132cecdfbd4d705adf0317fb23a932eef2364612f046e"
+    },
+    {
+      "index": 29,
+      "timestamp": "2026-02-18T09:12:25.402078",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218144225",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "03cb31fcb49e884f505132cecdfbd4d705adf0317fb23a932eef2364612f046e",
+      "hash": "4e26e2918e9b3eb9e672a0f97e72fd7e067802008f5f925578261481ccadcf4f"
+    },
+    {
+      "index": 30,
+      "timestamp": "2026-02-18T09:12:25.425091",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218144225",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "4e26e2918e9b3eb9e672a0f97e72fd7e067802008f5f925578261481ccadcf4f",
+      "hash": "dcbfd40931cd095611ceef96567723a6222cf315ffd5b0630992c097285bcbf9"
+    },
+    {
+      "index": 31,
+      "timestamp": "2026-02-18T09:35:42.262725",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218150542",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "dcbfd40931cd095611ceef96567723a6222cf315ffd5b0630992c097285bcbf9",
+      "hash": "d400f6db357eefa9ce9ef9ef9570c01c1f3276bf6760cdefb7ac2d095d71b1eb"
+    },
+    {
+      "index": 32,
+      "timestamp": "2026-02-18T09:35:42.271525",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260218150542",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "d400f6db357eefa9ce9ef9ef9570c01c1f3276bf6760cdefb7ac2d095d71b1eb",
+      "hash": "357ac579dadd68c48bc2e744cd5a532f43cc24b00e70c412bd40589d4530cf00"
+    },
+    {
+      "index": 33,
+      "timestamp": "2026-02-21T10:28:54.765556",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "CASE002",
+      "details": {
+        "transaction_count": 112,
+        "customer_id": "CUST-2024-0783",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "357ac579dadd68c48bc2e744cd5a532f43cc24b00e70c412bd40589d4530cf00",
+      "hash": "4e8c3facc2fcb6f69f81164967e4278fc706345746d7fa4c7f384515f79bed47"
+    },
+    {
+      "index": 34,
+      "timestamp": "2026-02-21T10:28:54.776341",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "CASE002",
+      "details": {
+        "risk_score": 0.98,
+        "patterns_detected": 3,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "4e8c3facc2fcb6f69f81164967e4278fc706345746d7fa4c7f384515f79bed47",
+      "hash": "33060b58932126f55396f7f947194e0bff41989c62754ab9dc9b219b566f708a"
+    },
+    {
+      "index": 35,
+      "timestamp": "2026-02-21T10:30:51.079310",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221160051",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "33060b58932126f55396f7f947194e0bff41989c62754ab9dc9b219b566f708a",
+      "hash": "470dc7682ddc56804d4ef71ad7686268d1c067101613b33db4451c931d324dea"
+    },
+    {
+      "index": 36,
+      "timestamp": "2026-02-21T10:30:51.087816",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221160051",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "470dc7682ddc56804d4ef71ad7686268d1c067101613b33db4451c931d324dea",
+      "hash": "fef95d9fbf8ae9e73d99c4467202c9a4424d5474fe7ba85fa2aa07bc71acd560"
+    },
+    {
+      "index": 37,
+      "timestamp": "2026-02-21T10:33:51.517485",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "CASE002",
+      "details": {
+        "transaction_count": 112,
+        "customer_id": "CUST-2024-0783",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "fef95d9fbf8ae9e73d99c4467202c9a4424d5474fe7ba85fa2aa07bc71acd560",
+      "hash": "3ac8bebc318cb6c7459348e308a407c0bf6a795d6ea8608a606bf3e0bc3773fe"
+    },
+    {
+      "index": 38,
+      "timestamp": "2026-02-21T10:33:51.526858",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "CASE002",
+      "details": {
+        "risk_score": 0.98,
+        "patterns_detected": 3,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "3ac8bebc318cb6c7459348e308a407c0bf6a795d6ea8608a606bf3e0bc3773fe",
+      "hash": "d8f24500d715c69bfb54a4bde11aca3af5b570c0623558dbeaa5c6155ace329c"
+    },
+    {
+      "index": 39,
+      "timestamp": "2026-02-21T10:39:58.673295",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221160958",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "d8f24500d715c69bfb54a4bde11aca3af5b570c0623558dbeaa5c6155ace329c",
+      "hash": "18bef8c760a0c5881923762f68802429354f9ae7a6d5cc80d0d18eaf0a713ec0"
+    },
+    {
+      "index": 40,
+      "timestamp": "2026-02-21T10:39:58.684595",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221160958",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "18bef8c760a0c5881923762f68802429354f9ae7a6d5cc80d0d18eaf0a713ec0",
+      "hash": "3411c3548b092a109b03e07bbafaf923b23088ad2d4abe58e9feef9962702a1c"
+    },
+    {
+      "index": 41,
+      "timestamp": "2026-02-21T10:53:36.085592",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162336",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "3411c3548b092a109b03e07bbafaf923b23088ad2d4abe58e9feef9962702a1c",
+      "hash": "76d2b945ba256dfe94f7c0e3f6225c7229e38daed4629c243f8002101d06b01c"
+    },
+    {
+      "index": 42,
+      "timestamp": "2026-02-21T10:53:36.093351",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162336",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "76d2b945ba256dfe94f7c0e3f6225c7229e38daed4629c243f8002101d06b01c",
+      "hash": "f27ce8043cd04695c449a74daf5e1d224a0c591158d2e4a9dfd7201d50b07e0f"
+    },
+    {
+      "index": 43,
+      "timestamp": "2026-02-21T10:53:46.153258",
+      "action": "SAR_GENERATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162336",
+      "details": {
+        "ai_model": "Gemini Pro 1.5",
+        "content_length": 3975,
+        "timestamp": "2026-02-21T10:53:46.153204"
+      },
+      "previous_state": null,
+      "new_state": "58b823c250db25d77c60946d468650e99c9a191a8bf9752c8fab7915b43e9548",
+      "previous_hash": "f27ce8043cd04695c449a74daf5e1d224a0c591158d2e4a9dfd7201d50b07e0f",
+      "hash": "873cc90d5d016c0c59beecca5b7ce369730845fef18ec44a2367520e7b58a6a0"
+    },
+    {
+      "index": 44,
+      "timestamp": "2026-02-21T10:53:46.523195",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162336",
+      "details": {
+        "file": "SAR_SAR-20260221162336.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "873cc90d5d016c0c59beecca5b7ce369730845fef18ec44a2367520e7b58a6a0",
+      "hash": "a014c96ec40d9628f6df890d6da25bf1d05744b601ec3d77711fa645ad575c06"
+    },
+    {
+      "index": 45,
+      "timestamp": "2026-02-21T10:53:55.126380",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162336",
+      "details": {
+        "file": "SAR_SAR-20260221162336.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "a014c96ec40d9628f6df890d6da25bf1d05744b601ec3d77711fa645ad575c06",
+      "hash": "9783df4cdb104a4af0d3a977bb4ad39ee8dd74f86adc22b9cb98140c0a1f81e8"
+    },
+    {
+      "index": 46,
+      "timestamp": "2026-02-21T10:54:05.341552",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162336",
+      "details": {
+        "file": "SAR_SAR-20260221162336.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "9783df4cdb104a4af0d3a977bb4ad39ee8dd74f86adc22b9cb98140c0a1f81e8",
+      "hash": "925b36756ebc85ab2df1c95cf3115c9062224d406cc074efe13a9cca72fe7183"
+    },
+    {
+      "index": 47,
+      "timestamp": "2026-02-21T10:54:09.784983",
+      "action": "ALERT_SENT",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162336",
+      "details": {
+        "recipients": [
+          "anveshchaurpagar193@gmail.com"
+        ],
+        "alert_type": "SAR_EMAIL",
+        "sent_timestamp": "2026-02-21T10:54:09.784970",
+        "email_status": {
+          "status": "sent"
+        }
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "925b36756ebc85ab2df1c95cf3115c9062224d406cc074efe13a9cca72fe7183",
+      "hash": "a63410c0c111c9eee3dbbd54848706379eadfc1e5dbb85e4b207ea9533a02a9c"
+    },
+    {
+      "index": 48,
+      "timestamp": "2026-02-21T10:55:15.911029",
+      "action": "AI_MODEL_SWITCH",
+      "user": "demo_user",
+      "case_id": "SYSTEM",
+      "details": {
+        "previous_model": "Llama 2 7B",
+        "new_model": "Gemini Pro 1.5"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "a63410c0c111c9eee3dbbd54848706379eadfc1e5dbb85e4b207ea9533a02a9c",
+      "hash": "32571c9890765bb7b1b9e2f848106cf0186d58f3d39f6f4f4b6773dbbac59954"
+    },
+    {
+      "index": 49,
+      "timestamp": "2026-02-21T10:56:14.938399",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162614",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "32571c9890765bb7b1b9e2f848106cf0186d58f3d39f6f4f4b6773dbbac59954",
+      "hash": "3b1b6856a627a30015c33bdbb30d8dad7105362f14b574de168fa52a270068a7"
+    },
+    {
+      "index": 50,
+      "timestamp": "2026-02-21T10:56:14.954036",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162614",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "3b1b6856a627a30015c33bdbb30d8dad7105362f14b574de168fa52a270068a7",
+      "hash": "d5811314cc9ab243f6d2f8a810e069f775ec0f2df1b212098aca82e1f6acbcd8"
+    },
+    {
+      "index": 51,
+      "timestamp": "2026-02-21T10:56:22.043540",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162614",
+      "details": {
+        "file": "SAR_SAR-20260221162614.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "d5811314cc9ab243f6d2f8a810e069f775ec0f2df1b212098aca82e1f6acbcd8",
+      "hash": "b5f6088180692b692d2037a81e034f69bd7f469b2c0e1b585bc01a98814ad50d"
+    },
+    {
+      "index": 52,
+      "timestamp": "2026-02-21T10:56:26.805335",
+      "action": "SAR_GENERATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162614",
+      "details": {
+        "ai_model": "Gemini Pro 1.5",
+        "content_length": 3975,
+        "timestamp": "2026-02-21T10:56:26.805267"
+      },
+      "previous_state": null,
+      "new_state": "58b823c250db25d77c60946d468650e99c9a191a8bf9752c8fab7915b43e9548",
+      "previous_hash": "b5f6088180692b692d2037a81e034f69bd7f469b2c0e1b585bc01a98814ad50d",
+      "hash": "d8e599e9ffaef51080211511b1263c892d7fda7cd15dc79c7850311abdc7d7c5"
+    },
+    {
+      "index": 53,
+      "timestamp": "2026-02-21T10:56:26.885452",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162614",
+      "details": {
+        "file": "SAR_SAR-20260221162614.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "d8e599e9ffaef51080211511b1263c892d7fda7cd15dc79c7850311abdc7d7c5",
+      "hash": "e6a04cc73c20146eaad1d9a0d86206860320a6e92f6b37fbb14258b560e45fe1"
+    },
+    {
+      "index": 54,
+      "timestamp": "2026-02-21T10:58:10.687896",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162810",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "e6a04cc73c20146eaad1d9a0d86206860320a6e92f6b37fbb14258b560e45fe1",
+      "hash": "8c0daaf3cf61f78fb67e82578f87975095d0ee24234f14a5a720d985806b0af0"
+    },
+    {
+      "index": 55,
+      "timestamp": "2026-02-21T10:58:10.701923",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162810",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "8c0daaf3cf61f78fb67e82578f87975095d0ee24234f14a5a720d985806b0af0",
+      "hash": "cc146109db9f533b9b6b612052bd5f2c44620cd02cf05d8436e5a991c08a37f6"
+    },
+    {
+      "index": 56,
+      "timestamp": "2026-02-21T10:58:28.205372",
+      "action": "SAR_GENERATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162810",
+      "details": {
+        "ai_model": "Gemini Pro 1.5",
+        "content_length": 3975,
+        "timestamp": "2026-02-21T10:58:28.205313"
+      },
+      "previous_state": null,
+      "new_state": "58b823c250db25d77c60946d468650e99c9a191a8bf9752c8fab7915b43e9548",
+      "previous_hash": "cc146109db9f533b9b6b612052bd5f2c44620cd02cf05d8436e5a991c08a37f6",
+      "hash": "fc388081f07e37d2b4266bc8e06386febfc3f62936b8cdce27de3ee5c97286ef"
+    },
+    {
+      "index": 57,
+      "timestamp": "2026-02-21T10:58:28.289616",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162810",
+      "details": {
+        "file": "SAR_SAR-20260221162810.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "fc388081f07e37d2b4266bc8e06386febfc3f62936b8cdce27de3ee5c97286ef",
+      "hash": "41c37a32f3deade35546c4cf65e288f07ffd75beebd6768dc277e9af81480ea7"
+    },
+    {
+      "index": 58,
+      "timestamp": "2026-02-21T10:58:35.600822",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162810",
+      "details": {
+        "file": "SAR_SAR-20260221162810.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "41c37a32f3deade35546c4cf65e288f07ffd75beebd6768dc277e9af81480ea7",
+      "hash": "fa3330ccb5e88a3f8846c675ead1d6cc761426a3c5ec61dab2afe61114eda79c"
+    },
+    {
+      "index": 59,
+      "timestamp": "2026-02-21T10:58:38.811247",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162810",
+      "details": {
+        "file": "SAR_SAR-20260221162810.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "fa3330ccb5e88a3f8846c675ead1d6cc761426a3c5ec61dab2afe61114eda79c",
+      "hash": "1642d84d8d211e605ffebfe8b0ac64cd8dc3f8d13292088ada86f6671b0dc16f"
+    },
+    {
+      "index": 60,
+      "timestamp": "2026-02-21T10:58:42.779979",
+      "action": "ALERT_SENT",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162810",
+      "details": {
+        "recipients": [
+          "anveshchaurpagar193@gmail.com"
+        ],
+        "alert_type": "SAR_EMAIL",
+        "sent_timestamp": "2026-02-21T10:58:42.779952",
+        "email_status": {
+          "status": "sent"
+        }
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "1642d84d8d211e605ffebfe8b0ac64cd8dc3f8d13292088ada86f6671b0dc16f",
+      "hash": "400bf435d6e7779662e0f7127f46805603c0235e21c90e1dc467241c7cd5a611"
+    },
+    {
+      "index": 61,
+      "timestamp": "2026-02-21T11:01:35.953841",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221162810",
+      "details": {
+        "file": "SAR_SAR-20260221162810.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "400bf435d6e7779662e0f7127f46805603c0235e21c90e1dc467241c7cd5a611",
+      "hash": "c66f80700acc86448da3ab5d22cd61cd8e238cf59c9db7ba72acd920dfe55f9e"
+    },
+    {
+      "index": 62,
+      "timestamp": "2026-02-21T11:12:14.101370",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "CASE005",
+      "details": {
+        "transaction_count": 65,
+        "customer_id": "CUST-2024-0567",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "c66f80700acc86448da3ab5d22cd61cd8e238cf59c9db7ba72acd920dfe55f9e",
+      "hash": "0e002efa03940bfdd2e0ade5cace42549ddee08c355cdfe09fd6b29cd3101a83"
+    },
+    {
+      "index": 63,
+      "timestamp": "2026-02-21T11:12:14.109206",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "CASE005",
+      "details": {
+        "risk_score": 0.98,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "0e002efa03940bfdd2e0ade5cace42549ddee08c355cdfe09fd6b29cd3101a83",
+      "hash": "55dcee4b7393e0e63298290f5fe599f92d4e2b97296673f7935eeab29a5157e6"
+    },
+    {
+      "index": 64,
+      "timestamp": "2026-02-21T11:12:29.119706",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "CASE005",
+      "details": {
+        "transaction_count": 65,
+        "customer_id": "CUST-2024-0567",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "55dcee4b7393e0e63298290f5fe599f92d4e2b97296673f7935eeab29a5157e6",
+      "hash": "e38d05276998f402bd04f18075200a98cdbc5aff0dfe5a38bb4643da29f1f359"
+    },
+    {
+      "index": 65,
+      "timestamp": "2026-02-21T11:12:29.126952",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "CASE005",
+      "details": {
+        "risk_score": 0.98,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "e38d05276998f402bd04f18075200a98cdbc5aff0dfe5a38bb4643da29f1f359",
+      "hash": "eb3802c9bdc7bda876caedb2ba35375de0f8ae9228abc51dd08d6805cda3a307"
+    },
+    {
+      "index": 66,
+      "timestamp": "2026-02-21T11:12:39.205547",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "CASE005",
+      "details": {
+        "file": "SAR_CASE005.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "eb3802c9bdc7bda876caedb2ba35375de0f8ae9228abc51dd08d6805cda3a307",
+      "hash": "463ce02789474629ef2c81243f866b08a6816c43e6260d0ff943b20d3b4b6a41"
+    },
+    {
+      "index": 67,
+      "timestamp": "2026-02-21T11:13:04.891797",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "CASE005",
+      "details": {
+        "transaction_count": 65,
+        "customer_id": "CUST-2024-0567",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "463ce02789474629ef2c81243f866b08a6816c43e6260d0ff943b20d3b4b6a41",
+      "hash": "b414cc21403893cbece6f0219fc3150baf8176ff6608211c5954df9c57fe0d93"
+    },
+    {
+      "index": 68,
+      "timestamp": "2026-02-21T11:13:04.922688",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "CASE005",
+      "details": {
+        "risk_score": 0.98,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "b414cc21403893cbece6f0219fc3150baf8176ff6608211c5954df9c57fe0d93",
+      "hash": "8e8a2adf89ea1bf9efa51f7fd691af429624096c38501b4040c99f10276e5e6a"
+    },
+    {
+      "index": 69,
+      "timestamp": "2026-02-21T11:13:15.661418",
+      "action": "SAR_GENERATED",
+      "user": "demo_user",
+      "case_id": "CASE005",
+      "details": {
+        "ai_model": "Gemini Pro 1.5",
+        "content_length": 3536,
+        "timestamp": "2026-02-21T11:13:15.661355"
+      },
+      "previous_state": null,
+      "new_state": "1763ec87b78851d087a585859fb68173dc516d337c95da4ad40d1f580464c4bc",
+      "previous_hash": "8e8a2adf89ea1bf9efa51f7fd691af429624096c38501b4040c99f10276e5e6a",
+      "hash": "65460c42d08fdb7013a9991aa4375397f5c9a5fb95e425779164bd69afa7fe2f"
+    },
+    {
+      "index": 70,
+      "timestamp": "2026-02-21T11:13:15.808764",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "CASE005",
+      "details": {
+        "file": "SAR_CASE005.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "65460c42d08fdb7013a9991aa4375397f5c9a5fb95e425779164bd69afa7fe2f",
+      "hash": "cac84ceeedb1e5e6e0dbb000d65c92a8424b3b02209fb6696601017c3bada42f"
+    },
+    {
+      "index": 71,
+      "timestamp": "2026-02-21T11:13:24.312409",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "CASE005",
+      "details": {
+        "file": "SAR_CASE005.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "cac84ceeedb1e5e6e0dbb000d65c92a8424b3b02209fb6696601017c3bada42f",
+      "hash": "23939ba0c8463cb80c8d7d3b81613ccb2ceccf3ca9bd3ac4e090bc937c584091"
+    },
+    {
+      "index": 72,
+      "timestamp": "2026-02-21T11:29:19.088291",
+      "action": "AI_MODEL_SWITCH",
+      "user": "demo_user",
+      "case_id": "SYSTEM",
+      "details": {
+        "previous_model": "Llama 2 7B",
+        "new_model": "Gemini Pro 1.5"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "23939ba0c8463cb80c8d7d3b81613ccb2ceccf3ca9bd3ac4e090bc937c584091",
+      "hash": "13ca7bc13b03f443ca24dcb60aa7f92d8a6cefb57c163221ef7f34ed7b7d2d44"
+    },
+    {
+      "index": 73,
+      "timestamp": "2026-02-21T11:29:28.334173",
+      "action": "AI_MODEL_SWITCH",
+      "user": "demo_user",
+      "case_id": "SYSTEM",
+      "details": {
+        "previous_model": "Llama 2 7B",
+        "new_model": "Gemini Pro 1.5"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "13ca7bc13b03f443ca24dcb60aa7f92d8a6cefb57c163221ef7f34ed7b7d2d44",
+      "hash": "7a57bf30c8b9be5930f6575361ee659ce72f50596920685b0efb6b5d7d6c5740"
+    },
+    {
+      "index": 74,
+      "timestamp": "2026-02-21T11:29:39.954097",
+      "action": "AI_MODEL_SWITCH",
+      "user": "demo_user",
+      "case_id": "SYSTEM",
+      "details": {
+        "previous_model": "Llama 2 7B",
+        "new_model": "Gemini Pro 1.5"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "7a57bf30c8b9be5930f6575361ee659ce72f50596920685b0efb6b5d7d6c5740",
+      "hash": "112786df7b316da6d3fa10d629caae5172de127efc1c58d465fe6ba4d41cd24e"
+    },
+    {
+      "index": 75,
+      "timestamp": "2026-02-21T11:32:15.350510",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221170215",
+      "details": {
+        "transaction_count": 15,
+        "customer_id": "CUST-789012",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "112786df7b316da6d3fa10d629caae5172de127efc1c58d465fe6ba4d41cd24e",
+      "hash": "4f130d4ca22424562e1cb42c71dcbc11554f393001414141ddb4f308ed6d94f0"
+    },
+    {
+      "index": 76,
+      "timestamp": "2026-02-21T11:32:15.369391",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221170215",
+      "details": {
+        "risk_score": 1.0,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "4f130d4ca22424562e1cb42c71dcbc11554f393001414141ddb4f308ed6d94f0",
+      "hash": "0e96c959e0f30e8e61acc1e5e57d222bea28d5f6e50b0eb6971ecccfd2fc9f4b"
+    },
+    {
+      "index": 77,
+      "timestamp": "2026-02-21T11:32:25.260174",
+      "action": "SAR_GENERATED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221170215",
+      "details": {
+        "ai_model": "Gemini Pro 1.5",
+        "content_length": 4004,
+        "timestamp": "2026-02-21T11:32:25.260105"
+      },
+      "previous_state": null,
+      "new_state": "44dab34440ba9dc8409482a1cfc07737f0c6eeea0bb6e4c99023359f97273c86",
+      "previous_hash": "0e96c959e0f30e8e61acc1e5e57d222bea28d5f6e50b0eb6971ecccfd2fc9f4b",
+      "hash": "7749322ad91a376639032dab5e8f583ba756079d4ebf948038e1aa7daaa6dac1"
+    },
+    {
+      "index": 78,
+      "timestamp": "2026-02-21T11:32:25.941856",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221170215",
+      "details": {
+        "file": "SAR_SAR-20260221170215.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "7749322ad91a376639032dab5e8f583ba756079d4ebf948038e1aa7daaa6dac1",
+      "hash": "3f71f29d3ac77287b40681dd0cf89ac5ea166cec2e6d116190a1a4619dd0f490"
+    },
+    {
+      "index": 79,
+      "timestamp": "2026-02-21T11:32:39.155458",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221170215",
+      "details": {
+        "file": "SAR_SAR-20260221170215.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "3f71f29d3ac77287b40681dd0cf89ac5ea166cec2e6d116190a1a4619dd0f490",
+      "hash": "22b0fc6f3569b569abf5798eadb114a6f4b18047f1078a618ab3be0ee84ab885"
+    },
+    {
+      "index": 80,
+      "timestamp": "2026-02-21T11:33:52.266338",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221170215",
+      "details": {
+        "file": "SAR_SAR-20260221170215.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "22b0fc6f3569b569abf5798eadb114a6f4b18047f1078a618ab3be0ee84ab885",
+      "hash": "638e811c4d24e0b608e36146afc6d2164178895216ace99d5f8662a14791be08"
+    },
+    {
+      "index": 81,
+      "timestamp": "2026-02-21T11:33:57.239977",
+      "action": "ALERT_SENT",
+      "user": "demo_user",
+      "case_id": "SAR-20260221170215",
+      "details": {
+        "recipients": [
+          "anveshchaurpagar151@gmail.com"
+        ],
+        "alert_type": "SAR_EMAIL",
+        "sent_timestamp": "2026-02-21T11:33:57.239953",
+        "email_status": {
+          "status": "sent"
+        }
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "638e811c4d24e0b608e36146afc6d2164178895216ace99d5f8662a14791be08",
+      "hash": "5e91753193d8a95c4feb9ff11a8c3bce17fa6adfdca85f74750ea8a40f6d40dd"
+    },
+    {
+      "index": 82,
+      "timestamp": "2026-02-21T11:35:40.202522",
+      "action": "PDF_DOWNLOADED",
+      "user": "demo_user",
+      "case_id": "SAR-20260221170215",
+      "details": {
+        "file": "SAR_SAR-20260221170215.pdf"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "5e91753193d8a95c4feb9ff11a8c3bce17fa6adfdca85f74750ea8a40f6d40dd",
+      "hash": "25c25dc0ea33fda5877b5f6ba773b92989ef8659f2bf3a835e6c52d3466d98f0"
+    },
+    {
+      "index": 83,
+      "timestamp": "2026-02-21T11:35:44.776633",
+      "action": "ALERT_SENT",
+      "user": "demo_user",
+      "case_id": "SAR-20260221170215",
+      "details": {
+        "recipients": [
+          "mustansir.dabhiya24@vit.edu"
+        ],
+        "alert_type": "SAR_EMAIL",
+        "sent_timestamp": "2026-02-21T11:35:44.776612",
+        "email_status": {
+          "status": "sent"
+        }
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "25c25dc0ea33fda5877b5f6ba773b92989ef8659f2bf3a835e6c52d3466d98f0",
+      "hash": "29bc58f352c7492699cae3ed7aaf324b17e0230a1dd2afdf7575ab5e055cfdba"
+    },
+    {
+      "index": 84,
+      "timestamp": "2026-02-21T11:37:57.273900",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "CASE008",
+      "details": {
+        "transaction_count": 12,
+        "customer_id": "CUST-2024-0034",
+        "initial_risk": "LOW"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "29bc58f352c7492699cae3ed7aaf324b17e0230a1dd2afdf7575ab5e055cfdba",
+      "hash": "b4135763d16e795125b16ecdb14bc47285915de582010b89d32f339165b1c5eb"
+    },
+    {
+      "index": 85,
+      "timestamp": "2026-02-21T11:37:57.290901",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "CASE008",
+      "details": {
+        "risk_score": 0.15,
+        "patterns_detected": 0,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "b4135763d16e795125b16ecdb14bc47285915de582010b89d32f339165b1c5eb",
+      "hash": "dffd8bccd95d67ed6c16469cd005dd6268bc5fa8c8b36f7d884b5940dbfa0428"
+    },
+    {
+      "index": 86,
+      "timestamp": "2026-02-21T11:38:17.869361",
+      "action": "CASE_CREATED",
+      "user": "demo_user",
+      "case_id": "CASE005",
+      "details": {
+        "transaction_count": 65,
+        "customer_id": "CUST-2024-0567",
+        "initial_risk": "CRITICAL"
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "dffd8bccd95d67ed6c16469cd005dd6268bc5fa8c8b36f7d884b5940dbfa0428",
+      "hash": "64017f51d1f78acbf2699e39b6a054bb272c41f91bc152cece82f9e30ff83266"
+    },
+    {
+      "index": 87,
+      "timestamp": "2026-02-21T11:38:17.884476",
+      "action": "ANALYSIS_EXECUTED",
+      "user": "demo_user",
+      "case_id": "CASE005",
+      "details": {
+        "risk_score": 0.98,
+        "patterns_detected": 4,
+        "detection_types": [
+          "structuring",
+          "smurfing",
+          "layering"
+        ]
+      },
+      "previous_state": null,
+      "new_state": null,
+      "previous_hash": "64017f51d1f78acbf2699e39b6a054bb272c41f91bc152cece82f9e30ff83266",
+      "hash": "7d010c0bd2f523edd0a5dbe05b92c106e3fd04e985fabc854b76352e8b3a29ce"
+    },
+    {
+      "index": 88,
+      "timestamp": "2026-02-21T11:38:33.609942",
+      "action": "SAR_GENERATED",
+      "user": "demo_user",
+      "case_id": "CASE005",
+      "details": {
+        "ai_model": "Gemini Pro 1.5",
+        "content_length": 3554,
+        "timestamp": "2026-02-21T11:38:33.609879"
+      },
+      "previous_state": null,
+      "new_state": "303ecb05153f83bbfda2114c8e9f17aafb6416d1c3084dfb68a3cc092ab6ede4",
+      "previous_hash": "7d010c0bd2f523edd0a5dbe05b92c106e3fd04e985fabc854b76352e8b3a29ce",
+      "hash": "e921512a78a5a807a4a127a2c957dd743dff6faf0899538f55012d05abe9266f"
+    }
+  ],
+  "previous_hash": "e921512a78a5a807a4a127a2c957dd743dff6faf0899538f55012d05abe9266f",
+  "last_updated": "2026-02-21T11:38:33.612599",
+  "chain_length": 88,
+  "version": "2.0"
+}
